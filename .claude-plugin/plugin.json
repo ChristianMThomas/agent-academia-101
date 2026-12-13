@@ -1,0 +1,11 @@
+{
+  "name": "agent-academia-101",
+  "version": "1.0.0",
+  "description": "Sixteen Claude Code skills and three subagents that turn a capable but unguided agent into a disciplined engineering partner: session kickoff and model routing, context handoffs, security audits, data-structure reviews, a gated audit-then-push pipeline, and a full AI agent design toolkit, and layout remixing.",
+  "author": {
+    "name": "Christian Thomas",
+    "url": "https://github.com/ChristianMThomas"
+  },
+  "homepage": "https://github.com/ChristianMThomas",
+  "keywords": ["skills", "workflow", "security", "git", "handoff", "productivity"]
+}

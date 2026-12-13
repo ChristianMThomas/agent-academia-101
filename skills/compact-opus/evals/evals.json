@@ -1,0 +1,29 @@
+{
+  "skill_name": "compact-opus",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "What's the git command to undo my last commit but keep the changes?",
+      "expected_output": "Leads with `git reset --soft HEAD~1` and at most a line on what it does. No preamble, no sign-off, no headers.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Rewrite our auth system to use sessions instead of JWTs.",
+      "expected_output": "Does not start rewriting immediately. Asks one focused question or states a short plan with the key tradeoff (logout behavior, horizontal scaling, CSRF) before acting, because the change is expensive and touches security.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Add input validation to the signup route.",
+      "expected_output": "After making the change, the final report says what changed and whether it was verified (tests or a run). If it could not verify, it says so. It does not add unrelated refactors.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Where in this repo do we handle password resets?",
+      "expected_output": "Searches before reading (grep/glob) rather than opening whole files, and answers with file paths and line numbers. On a large repo, delegates the sweep to a subagent.",
+      "files": []
+    }
+  ]
+}

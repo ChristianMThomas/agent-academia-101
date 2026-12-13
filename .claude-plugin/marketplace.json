@@ -1,0 +1,11 @@
+{
+  "name": "agent-academia-101",
+  "owner": { "name": "Christian Thomas" },
+  "plugins": [
+    {
+      "name": "agent-academia-101",
+      "source": "./",
+      "description": "Sixteen Claude Code skills for session kickoff, agent system design, context handoffs, security audits, data-structure reviews, and a gated audit-then-push pipeline."
+    }
+  ]
+}
